@@ -61,8 +61,7 @@ Seluruh 69 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan 
 <img src="assets/preview-style-a35.png" alt="Preview Style A35 - Warm Thick-Line 2D Cartoon" width="320" />
 
 ### 6. Referensi Gaya `A36` (*2.5D Low-Poly Cel-Shaded Toon Hybrid*)
-*Mencakup: **A36** 2.5D Low-Poly Cel-Shaded Toon Hybrid — karakter & lingkungan 3D low-poly berbidang geometris yang dipadukan dengan outline tinta hitam cel-shaded 2D dan pencahayaan toon hangat.*
-*(Lihat gambar kartu referensi `A36` di atas; simpan sebagai `assets/preview-style-a36.png` saat mengunggah ke GitHub)*
+<img src="assets/preview-style-a36.jpg" alt="Preview Style A35 - Warm Thick-Line 2D Cartoon" width="320" />
 
 ---
 
