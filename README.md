@@ -11,7 +11,7 @@ Skill ini memandu proses produksi secara terstruktur mulai dari **Setup Gate** (
 * **Dukungan Multi-Karakter Terkunci (*Frozen Multi-Character Anchor*):** Menjaga konsistensi siluet, pakaian, warna aksen, dan profil suara setiap karakter di seluruh klip berdurasi 10 detik agar tidak tertukar atau berubah bentuk.
 * **3 Mode Penyampaian Audio:** Mendukung format **Narasi** (*narration-only*), **Dialog** (*character dialogue-only*), maupun **Narasi dan Dialog** (*combined*) dalam bahasa audio apa pun (Indonesia, Inggris, Jawa, dll.).
 * **Prompt Generasi 100% Bahasa Inggris:** Otomatis menyusun *prompt* teknis dalam bahasa Inggris yang bersih dari teks layar (*no subtitles/speech bubbles*), lengkap dengan catatan pasca-produksi (*CapCut/SFX Note*) secara terpisah.
-* **68 Pilihan Gaya Visual:** Terdiri dari **35 Model Engine Styles (`A1`–`A35`)** dan **33 Code Engine Styles (`B1`–`B33`)**.
+* **69 Pilihan Gaya Visual:** Terdiri dari **36 Model Engine Styles (`A1`–`A36`)** dan **33 Code Engine Styles (`B1`–`B33`)**.
 
 ---
 
@@ -20,11 +20,14 @@ Skill ini memandu proses produksi secara terstruktur mulai dari **Setup Gate** (
 ```text
 multi-karakter-stikman/
 ├── assets/
+│   ├── preview-styles-a1-a9.png             # Gambar preview gaya inti A1-A9
+│   ├── preview-styles-b1-b8.png             # Gambar preview gaya inti B1-B8
 │   ├── preview-styles-a10-a19-b9-b18.png    # Gambar preview gaya A10-A19 & B9-B18
 │   ├── preview-styles-a20-a34-b19-b33.png   # Gambar preview gaya A20-A34 & B19-B33
-│   └── preview-style-a35.png                # Gambar preview referensi gaya A35
+│   ├── preview-style-a35.png                # Gambar preview referensi gaya A35
+│   └── preview-style-a36.png                # Gambar preview referensi gaya A36
 ├── SKILL.md                                 # File instruksi utama skill (Setup Gate, Phase A & Phase B)
-└── README.md                                # Dokumentasi bahasa Indonesia & katalog lengkap 68 gaya visual
+└── README.md                                # Dokumentasi bahasa Indonesia & katalog lengkap 69 gaya visual
 ```
 
 ---
@@ -33,22 +36,20 @@ multi-karakter-stikman/
 
 1. Unggah atau pasang folder skill ini ke dalam direktori skills asisten AI Anda.
 2. Panggil skill dengan menyebutkan topik video yang ingin dibuat (contoh: *"Buatkan video stikman multi-karakter tentang cara mengatasi susah tidur"*).
-3. Jawab pertanyaan **Setup Gate** (jumlah karakter, nama karakter, kode gaya `A1`–`A35` atau `B1`–`B33`, rasio aspek `9:16` / `16:9`, durasi, bahasa audio, dan mode `Narasi` / `Dialog` / `Narasi dan Dialog`).
+3. Jawab pertanyaan **Setup Gate** (jumlah karakter, nama karakter, kode gaya `A1`–`A36` atau `B1`–`B33`, rasio aspek `9:16` / `16:9`, durasi, bahasa audio, dan mode `Narasi` / `Dialog` / `Narasi dan Dialog`).
 4. Tinjau dan setujui **Phase A** (naskah & *storyboard*), lalu dapatkan **Phase B** (*prompt* siap *copy-paste* per klip 10 detik).
 
 ---
 
-## Galeri Preview Visual Lengkap (Seluruh 68 Gaya: `A1`–`A35` & `B1`–`B33`)
+## Galeri Preview Visual Lengkap (Seluruh 69 Gaya: `A1`–`A36` & `B1`–`B33`)
 
-Seluruh 68 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan di folder `assets/` (dan pratinjau `A1`–`A9` serta `B1`–`B8` juga ditampilkan pada pesan pembuatan paket ini):
+Seluruh 69 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan di folder `assets/` (serta kartu referensi `A36` yang ditampilkan pada pesan pembuatan paket ini):
 
 ### 1. Model Engine Styles (`A1` – `A9`) — Gaya Inti (*Core Styles*)
-*Mencakup: **A1** Classic Black & White, **A2** Modern Pop (Beanie Zeke), **A3** Prehistoric Cave, **A4** Cozy Storytelling, **A5** Historical Cartoon, **A6** Amber Noir, **A7** Rubber Hose Animation, **A8** Studio Ghibli, **A9** Voxel Sandbox.*
-![Preview `A1`–`A9`](assets/preview-styles-a1-a9.jpg)
+![Preview Model Engine Styles A1-A9](assets/preview-styles-a1-a9.png)
 
 ### 2. Code Engine Styles (`B1` – `B8`) — Gaya Inti (*Core Styles*)
-*Mencakup: **B1** Minimal Line Art, **B2** Colorful Hand-Drawn, **B3** Retro TV, **B4** Survival Thriller, **B5** Avatar Explainer, **B6** Meme Story Animation, **B7** Pixel Theater, **B8** Greek Mythology.*
-![Preview `B1`–`B8`](assets/preview-styles-b1-b8.jpg)
+![Preview Code Engine Styles B1-B8](assets/preview-styles-b1-b8.png)
 
 ### 3. Tambahan Model & Code Engine Styles (`A10` – `A19` & `B9` – `B18`)
 ![Preview 20 Tambahan Engine Styles A10-A19 dan B9-B18](assets/preview-styles-a10-a19-b9-b18.png)
@@ -59,17 +60,21 @@ Seluruh 68 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan 
 ### 5. Referensi Gaya `A35` (*Warm Thick-Line 2D Cartoon*)
 <img src="assets/preview-style-a35.png" alt="Preview Style A35 - Warm Thick-Line 2D Cartoon" width="320" />
 
+### 6. Referensi Gaya `A36` (*2.5D Low-Poly Cel-Shaded Toon Hybrid*)
+*Mencakup: **A36** 2.5D Low-Poly Cel-Shaded Toon Hybrid — karakter & lingkungan 3D low-poly berbidang geometris yang dipadukan dengan outline tinta hitam cel-shaded 2D dan pencahayaan toon hangat.*
+*(Lihat gambar kartu referensi `A36` di atas; simpan sebagai `assets/preview-style-a36.png` saat mengunggah ke GitHub)*
+
 ---
 
-## Katalog Lengkap 68 Gaya Visual (Visual Styles) & Preview
+## Katalog Lengkap 69 Gaya Visual (Visual Styles) & Preview
 
-Skill ini mendukung **68 gaya visual terkurasi** yang dibagi ke dalam dua mesin produksi utama:
-1. **Model Engine (`A1` – `A35`)**: Menghasilkan *prompt* video mandiri berdurasi ±10 detik untuk model AI generatif video (seperti Google Flow, Veo, Kling, Runway).
+Skill ini mendukung **69 gaya visual terkurasi** yang dibagi ke dalam dua mesin produksi utama:
+1. **Model Engine (`A1` – `A36`)**: Menghasilkan *prompt* video mandiri berdurasi ±10 detik untuk model AI generatif video (seperti Google Flow, Veo, Kling, Runway).
 2. **Code Engine (`B1` – `B33`)**: Memecah adegan menjadi aset berlapis (*layered assets*) dan spesifikasi animasi berbasis *timeline* untuk rendering kode/lokal.
 
 ---
 
-### A. Model Engine Styles (`A1` – `A35`)
+### A. Model Engine Styles (`A1` – `A36`)
 
 | Kode | Nama Gaya | Deskripsi & Karakteristik Visual | Preview Prompt / Gambaran Adegan |
 | :--- | :--- | :--- | :--- |
@@ -108,6 +113,7 @@ Skill ini mendukung **68 gaya visual terkurasi** yang dibagi ke dalam dua mesin 
 | **A33** | **Neon Noir Rain** | Suasana detektif tengah malam yang diguyur hujan deras dengan kilauan papan tanda neon yang memantul di genangan aspal basah. | *Rain-drenched midnight neon noir street, detective stickman under a dark umbrella with glowing red and blue neon signs reflecting in wet asphalt puddles.* |
 | **A34** | **Baroque Oil Painting** | Figur stikman berbusana bangsawan klasik di dalam lukisan cat minyak *chiaroscuro* bergaya Renaissance/Baroque berbingkai emas antik. | *Dramatic chiaroscuro Baroque oil painting with visible canvas brushwork and ornate gold frame, stick figures dressed in ruffled aristocratic collars.* |
 | **A35** | **Warm Thick-Line 2D Cartoon** | Karakter kartun 2D bergaya *chibi/stylized* dengan kepala membulat sedikit kotak, garis tepi tinta hitam tebal seragam, palet warna hangat (*terracotta, mustard yellow, warm brown, sage green*) dengan *soft-cel shading*, serta latar interior rumah bergaya buku cerita dengan *depth-of-field blur* halus. | *Stylized 2D chibi cartoon character with rounded-square head, bold uniform black ink outlines, warm terracotta and mustard yellow palette, soft-cel shading in a cozy storybook interior.* |
+| **A36** | **2.5D Low-Poly Cel-Shaded Toon Hybrid** | Perpaduan karakter & lingkungan 3D *low-poly* berbidang geometris (*faceted geometry*) dengan garis tepi tinta hitam *cel-shaded* 2D yang tegas, bayangan bertingkat (*flat-to-cel shading*), dan sudut kamera isometrik/miring 2.5D. | *2.5D low-poly cel-shaded toon hybrid scene, faceted geometric stick character with crisp black ink toon outlines, cobalt blue hoodie, warm sunlight cel shadows in an isometric geometric park.* |
 
 ---
 

@@ -1,11 +1,11 @@
 ---
 name: multi-karakter-stikman
-description: Create multi-character stickman animated videos for knowledge explainers and everyday life tips wrapped in light comedy across 68 styles (A1-A35 Model Engine and B1-B33 Code Engine). Use when planning, scripting, storyboarding, or generating English video prompts with customizable character counts, names, optional roles, video language, and delivery modes (narration, dialogue, or narration + dialogue).
+description: Create multi-character stickman animated videos for knowledge explainers and everyday life tips wrapped in light comedy across 69 styles (A1-A36 Model Engine and B1-B33 Code Engine). Use when planning, scripting, storyboarding, or generating English video prompts with customizable character counts, names, optional roles, video language, and delivery modes (narration, dialogue, or narration + dialogue).
 ---
 
 # Multi-Karakter Stikman
 
-Turn any topic, life tip, or knowledge concept into a multi-character stickman animated video wrapped in light comedy. Generates a structured director's treatment, storyboard, and self-contained ~10-second English clip generation prompts (Model Engine A) or layered scene/asset production plans (Code Engine B) across 68 curated visual styles.
+Turn any topic, life tip, or knowledge concept into a multi-character stickman animated video wrapped in light comedy. Generates a structured director's treatment, storyboard, and self-contained ~10-second English clip generation prompts (Model Engine A) or layered scene/asset production plans (Code Engine B) across 69 curated visual styles.
 
 ## When to Use
 
@@ -16,12 +16,12 @@ Turn any topic, life tip, or knowledge concept into a multi-character stickman a
 
 ## Two Video Creation Engines
 
-1. **Model Engine (A1-A35)**: Feeds standalone ~10-second English prompts and storyboards into video generation models (such as Google Flow / Veo) to render continuous multi-character shots with fluid motion and cinematic lighting.
+1. **Model Engine (A1-A36)**: Feeds standalone ~10-second English prompts and storyboards into video generation models (such as Google Flow / Veo) to render continuous multi-character shots with fluid motion and cinematic lighting.
 2. **Code Engine (B1-B33)**: Breaks scenes into layered visual assets (multiple characters, backgrounds, props) and timeline-paced animation specs for local/code-based rendering with voiceover, dialogue, captions, and SFX.
 
-## Visual Style Catalog (68 Styles)
+## Visual Style Catalog (69 Styles)
 
-### Model Engine Styles (A1 – A35)
+### Model Engine Styles (A1 – A36)
 
 - **A1 - Classic Black & White**: Minimalist monochrome stick figures (hollow heads, uniform medium line weight) on pure white (Light) or pure black (Dark) flat canvas, using at most 3 saturated accent colors on props/graphics and distinct simple accessories to tell characters apart.
 - **A2 - Modern Pop (Beanie Zeke & Friends)**: Minimalist 2D stick figures with signature solid-color accessories (e.g., bright red beanie without pom-pom, yellow t-shirt, or contrasting hoodies/caps) and black stick limbs.
@@ -60,6 +60,7 @@ Turn any topic, life tip, or knowledge concept into a multi-character stickman a
 - **A33 - Neon Noir Rain**: Rain-drenched midnight detective atmosphere with glowing neon signs reflecting across wet asphalt puddles.
 - **A34 - Baroque Oil Painting**: Stick figures dressed in classical aristocratic attire inside dramatic chiaroscuro Renaissance/Baroque oil paintings with antique gold framing.
 - **A35 - Warm Thick-Line 2D Cartoon**: Stylized chibi 2D cartoon characters with rounded-square heads, bold uniform black ink outlines, warm color palettes (terracotta, mustard yellow, warm brown, sage green) with soft-cel shading, and storybook domestic interior backgrounds with subtle depth-of-field blur.
+- **A36 - 2.5D Low-Poly Cel-Shaded Toon Hybrid**: Stylized faceted low-poly 3D geometric characters and environments blended with crisp 2D black cel-shaded ink outlines, flat-to-cel color shading, and isometric or angled 2.5D camera framing.
 
 ### Code Engine Styles (B1 – B33)
 
@@ -102,7 +103,7 @@ Turn any topic, life tip, or knowledge concept into a multi-character stickman a
 Before drafting any storyboard or prompts, confirm all required parameters below. If any required item is missing, ask for all missing items clearly in one concise message (in the user's conversation language) and wait:
 
 1. **Topic / Source Material**: Knowledge topic, everyday life tip, article, or story premise.
-2. **Engine & Style Code**: One of `A1`-`A35` or `B1`-`B33` (plus Light/Dark theme if choosing `A1` or `B1`).
+2. **Engine & Style Code**: One of `A1`-`A36` or `B1`-`B33` (plus Light/Dark theme if choosing `A1` or `B1`).
 3. **Aspect Ratio**: `16:9` (YouTube landscape) or `9:16` (Shorts / Reels / TikTok vertical).
 4. **Target Duration**: Multiples of 10 seconds (`30s`, `60s`, `90s`, `3min`, `5min`; defaults to `60s` = 6 clips if unspecified). Round non-multiples of 10 to the nearest 10-second step.
 5. **Character Count**: Exact number of characters appearing in the story (e.g., 2, 3, or 4 characters).
