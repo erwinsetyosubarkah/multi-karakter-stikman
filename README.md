@@ -38,17 +38,25 @@ multi-karakter-stikman/
 
 ---
 
-## Galeri Preview Visual Gaya (Visual Style Previews)
+## Galeri Preview Visual Lengkap (Seluruh 68 Gaya: `A1`–`A35` & `B1`–`B33`)
 
-Berikut adalah pratinjau visual (*preview*) untuk variasi gaya yang tersedia di katalog ini:
+Seluruh 68 variasi gaya visual telah dilengkapi *preview* visual yang tersimpan di folder `assets/` (dan pratinjau `A1`–`A9` serta `B1`–`B8` juga ditampilkan pada pesan pembuatan paket ini):
 
-### 1. Preview 20 Tambahan Engine Styles (`A10` – `A19` & `B9` – `B18`)
-![Preview 20 Tambahan Engine Styles](assets/preview-styles-a10-a19-b9-b18.png)
+### 1. Model Engine Styles (`A1` – `A9`) — Gaya Inti (*Core Styles*)
+*Mencakup: **A1** Classic Black & White, **A2** Modern Pop (Beanie Zeke), **A3** Prehistoric Cave, **A4** Cozy Storytelling, **A5** Historical Cartoon, **A6** Amber Noir, **A7** Rubber Hose Animation, **A8** Studio Ghibli, **A9** Voxel Sandbox.*
+![Preview `A1`–`A9`](assets/preview-styles-a1-a9.png)
 
-### 2. Preview 30 Tambahan Engine Styles (`A20` – `A34` & `B19` – `B33`)
-![Preview 30 Tambahan Engine Styles](assets/preview-styles-a20-a34-b19-b33.png)
+### 2. Code Engine Styles (`B1` – `B8`) — Gaya Inti (*Core Styles*)
+*Mencakup: **B1** Minimal Line Art, **B2** Colorful Hand-Drawn, **B3** Retro TV, **B4** Survival Thriller, **B5** Avatar Explainer, **B6** Meme Story Animation, **B7** Pixel Theater, **B8** Greek Mythology.*
+![Preview `B1`–`B8`](assets/preview-styles-b1-b8.png)
 
-### 3. Preview Referensi Gaya `A35` (*Warm Thick-Line 2D Cartoon*)
+### 3. Tambahan Model & Code Engine Styles (`A10` – `A19` & `B9` – `B18`)
+![Preview 20 Tambahan Engine Styles A10-A19 dan B9-B18](assets/preview-styles-a10-a19-b9-b18.png)
+
+### 4. Tambahan Model & Code Engine Styles (`A20` – `A34` & `B19` – `B33`)
+![Preview 30 Tambahan Engine Styles A20-A34 dan B19-B33](assets/preview-styles-a20-a34-b19-b33.png)
+
+### 5. Referensi Gaya `A35` (*Warm Thick-Line 2D Cartoon*)
 <img src="assets/preview-style-a35.png" alt="Preview Style A35 - Warm Thick-Line 2D Cartoon" width="320" />
 
 ---
